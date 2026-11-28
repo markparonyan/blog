@@ -1,0 +1,8 @@
+HSE Superapp — generated deployment bundle
+
+Source: https://github.com/markparonyan/superhse
+Rebuild in the source repository: npm ci && npm run export:blog -- /path/to/blog
+Do not edit this folder by hand; the next export replaces it.
+
+Deployment: commit and push public/hse/ in the blog repository. Its existing
+GitHub Pages workflow publishes https://markparonyan.com/hse/
