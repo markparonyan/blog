@@ -1,6 +1,6 @@
 HSE Superapp — generated deployment bundle
 
-Mode: static; approved iframe resources only, other sites open as links.
+Mode: static; iframe-first, with direct links for resources that do not render in frames.
 Source: https://github.com/markparonyan/superhse
 Rebuild in the source repository: npm ci && npm run export:blog -- /path/to/blog
 Do not edit this folder by hand; the next export replaces it.
