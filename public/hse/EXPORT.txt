@@ -1,6 +1,6 @@
 HSE Superapp — generated deployment bundle
 
-Mode: static; iframe-first, with direct links for resources that do not render in frames.
+Mode: static; iframe-first with batched preloading. Add ?preload=0 to disable warming.
 Source: https://github.com/markparonyan/superhse
 Rebuild in the source repository: npm ci && npm run export:blog -- /path/to/blog
 Do not edit this folder by hand; the next export replaces it.
